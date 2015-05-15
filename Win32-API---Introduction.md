@@ -172,6 +172,8 @@ Since this is a simple **Win32** C++ application,  only the base modules are loa
 
 There are more than these, but I will not list them here, as I will describe a part of their content more in depth in future tutorials.
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/window.PNG)
+--
 
-This completes this tutorial, as it was meant to only be an introduction to proper use of build features and familiarization of the main panels of VS's user interface.
+As for the **Win32 C++ application**, The result should look like this:
+
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/window.PNG)
