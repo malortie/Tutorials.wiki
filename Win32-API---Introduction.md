@@ -13,14 +13,14 @@ In this case, readers should refer to external C++ references for memory refresh
 * **Create, build, execute project**
 
 ##Table of content
-1. [A quick look at Visual Studio 2013's user interface]()
+1. [A quick look at VS's user interface]()
 2. [Creating the project]()
 3. [Building the solution]()
 4. [Launching from Visual Studio]()
 
 --
 
-#1. A quick look at Visual Studio 2013's user interface
+#Step 1. A quick look at VS's user interface
 
 Launch [Visual Studio 2013](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx). You should see the start page empty, as no projects have been created.  
 
@@ -37,16 +37,16 @@ Launch [Visual Studio 2013](https://www.visualstudio.com/en-us/downloads/downloa
 |**_3_** | **Solution explorer** | Readers should refer to this panel for any operation related to workspace or project managment. |
 |**_4_** | **Text editor** | This is where readers should write code. |
 |**_5_** | **Property window** | Used to display the properties of a particuliar selected item in either solution explorer such as a file or a control in design window. |
-|**_6_** | **Output** | When a project is compiling, this window is mainly used to observe build progression. It is important to keep an eye on this panel while building, as several useful informations such as warning, function deprecation or compile errors will show up in this area. |
+|**_6_** | **Output window** | When a project is compiling, this window is mainly used to observe build progression. It is important to keep an eye on this panel while building, as several useful informations such as warning, function deprecation or compile errors will show up in this area. |
 
-#2. Creating the project
+#Step 2. Creating the project
 
 To create a project, click on **New Project...**
 
 --
 
 ||
-|:-:|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio.png)|
 
 --
@@ -56,7 +56,7 @@ You will be asked to select what type of project to create, in this tutorial, we
 To create a Win32 C++ application, in the window, select to **Visual C++** **→** **Win32** **→** **Win32 Project**
 
 ||
-|:-:|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/new-project.png)|
 
 
@@ -70,7 +70,7 @@ In the **Solution name** field, rename **Win32Project1** to **win32-tutorials**.
 Once the proper changes are done, click **OK** to start up the application wizard.
 
 ||
-|:-:|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/new-project-2.png)|
 
 --
@@ -84,7 +84,7 @@ I will not explain or describe too much in depth, as these will be covered later
 For now, simply click **Next**.
 
 |Win32 Application Wizard First page|
-|:-:|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/win32-app-wizard.png)|
 
 --
@@ -97,7 +97,7 @@ Click on **Finish** to both complete and close project configuration wizard.
 
 
 |Win32 Application Wizard - Second page|
-|:-:|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/win32-app-wizard-2.png)|
 
 --
@@ -107,7 +107,7 @@ Once code generation from Win32 template samples is done, your main [IDE](http:/
 --
 
 |Main view after code generation|
-|:-:|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio-introduction.png)|
 
 -
@@ -124,46 +124,79 @@ Once code generation from Win32 template samples is done, your main [IDE](http:/
 
 --
 
-#Building the solution
+#Step 3. Building the solution
 
 ####Using the menu bar
 
-Proceed to the menu bar and click on **build** → **Build Solution**
+Proceed to the menu bar and click on **BUILD** **→** **Build Solution**.  
+
+Very often, programmers may want to use shortcuts to avoid navigation through menus in order to use a particuliar feature.
+
+**Build Solution** can be done as well by pressing shortcut key **F7**.
 
 ||
-|:-:|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/menu-build.png)|
 
 --
 
 ||
-|:-:|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-solution.png)|
 
 ####Using the solution explorer
 
+**Build Solution** can also be done in the **Solution Explorer** section, usually located on the left side of the [IDE](http://en.wikipedia.org/wiki/Integrated_development_environment).
+
+From the **Solution Explorer**, right-click on the solution, **win32-tutorials** in this case,  and then select **Build Solution**.  
+
+***Note***:  To build the entire solution will build all projects associated to it. If you wish to on;y build a single project, then rick click on the project, **introduction** in this case, and select **build**.
+
 ||
-|:-:|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-rmb.png)|
 
 --
 
-||
-|:-:|
+By default, once a build has started, Visual Studio will automaticaly switch to the **Output Window** so that you may see the progression of the build.
+
+Assuming that no code modification was made, the build should be successful.
+
+|Output window|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-output.png)|
 
 --
 
-#Step 3. Launching from Visual Studio
+#Step 4. Launching from Visual Studio
 
-In the upper left bound of the interface,
+In the main, **Tool bar** at the top, below the **Menu bar**, you should notice a button with a green arrow symbol, **Local Windows Debugger**.
+
+This is a way for launch the application in **Debug Mode**. By default, **Debug Mode** is always selected. You can change the mode to **Release**, which will prevent the debugger from stepping into functions when data inspection is required.
+
+During development, it is often a good practice to launch in **Debug Mode**.
 
 ||
-|:-:|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/ribbon.png)|
 
 --
 
+Once debugging has started, it is possible to see the main **dependencies** in the **Output** window that are loaded by Windows before running the application.  
+
+In a POSIX, or unix environment, these modules are equivalent to [shared libraries](http://en.wikipedia.org/wiki/Library_%28computing%29#Shared_libraries), except they have **\.so** as their extension.
+
+Since this is a simple **Win32** C++ application,  only the base modules are loaded, such as 
+
+* **combase.dll**, 
+* **kernel32.dll**, 
+* **user32.dll**, 
+* **msvcr120d.dll**  
+
+There are more than these, but I will not list them here, as I will describe a part of their content more in depth in future tutorials.
+
 ||
-|:-:|
+|:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/window.PNG)|
+
+This completes this tutorial, as it was meant to only be an introduction to proper use of build features and familiarization of the main panels of VS's user interface.
