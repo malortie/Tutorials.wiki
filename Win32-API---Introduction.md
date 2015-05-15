@@ -13,10 +13,10 @@ In this case, readers should refer to external C++ references for memory refresh
 * **Create, build, execute project**
 
 ##Table of content
-1. [A quick look at VS's user interface]()
-2. [Creating the project]()
-3. [Building the solution]()
-4. [Launching from Visual Studio]()
+1. [A quick look at VS's user interface](https://github.com/malortie/Tutorials/wiki/Win32-API---Introduction#step-1-a-quick-look-at-vss-user-interface)
+2. [Creating the project](https://github.com/malortie/Tutorials/wiki/Win32-API---Introduction#step-2-creating-the-project)
+3. [Building the solution](https://github.com/malortie/Tutorials/wiki/Win32-API---Introduction#step-3-building-the-solution)
+4. [Launching from Visual Studio](https://github.com/malortie/Tutorials/wiki/Win32-API---Introduction#step-4-launching-from-visual-studio)
 
 --
 
@@ -26,9 +26,7 @@ Launch [Visual Studio 2013](https://www.visualstudio.com/en-us/downloads/downloa
 
 ***Note***: If you are logged as a local user/guest or if you do not have a [Microsoft account](http://en.wikipedia.org/wiki/Microsoft_account), you will be prompted to [create one](https://login.live.com/). This step is **optional**.
 
-| _Visual Studio 2013 user interface_ |
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio-introduction-2.png)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio-introduction-2.png)
 
 |ID|Name|Details|
 |:--:|:--|:--|
@@ -45,9 +43,7 @@ To create a project, click on **New Project...**
 
 --
 
-||
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio.png)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio.png)
 
 --
 
@@ -55,9 +51,7 @@ You will be asked to select what type of project to create, in this tutorial, we
 
 To create a Win32 C++ application, in the window, select to **Visual C++** **→** **Win32** **→** **Win32 Project**
 
-||
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/new-project.png)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/new-project.png)
 
 
 --
@@ -69,9 +63,8 @@ In the **Solution name** field, rename **Win32Project1** to **win32-tutorials**.
 
 Once the proper changes are done, click **OK** to start up the application wizard.
 
-||
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/new-project-2.png)|
+
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/new-project-2.png)
 
 --
 
@@ -83,9 +76,7 @@ I will not explain or describe too much in depth, as these will be covered later
 
 For now, simply click **Next**.
 
-|Win32 Application Wizard First page|
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/win32-app-wizard.png)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/win32-app-wizard.png)
 
 --
 
@@ -96,9 +87,7 @@ By default, when you choose to create a **Win32 project**, the selected option w
 Click on **Finish** to both complete and close project configuration wizard.
 
 
-|Win32 Application Wizard - Second page|
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/win32-app-wizard-2.png)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/win32-app-wizard-2.png)
 
 --
 
@@ -106,9 +95,7 @@ Once code generation from Win32 template samples is done, your main [IDE](http:/
 
 --
 
-|Main view after code generation|
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio-introduction.png)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio-introduction.png)
 
 -
 
@@ -134,15 +121,11 @@ Very often, programmers may want to use shortcuts to avoid navigation through me
 
 **Build Solution** can be done as well by pressing shortcut key **F7**.
 
-||
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/menu-build.png)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/menu-build.png)
 
 --
 
-||
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-solution.png)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-solution.png)
 
 ####Using the solution explorer
 
@@ -152,9 +135,7 @@ From the **Solution Explorer**, right-click on the solution, **win32-tutorials**
 
 ***Note***:  To build the entire solution will build all projects associated to it. If you wish to on;y build a single project, then rick click on the project, **introduction** in this case, and select **build**.
 
-||
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-rmb.png)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-rmb.png)
 
 --
 
@@ -162,9 +143,7 @@ By default, once a build has started, Visual Studio will automaticaly switch to 
 
 Assuming that no code modification was made, the build should be successful.
 
-|Output window|
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-output.png)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-output.png)
 
 --
 
@@ -176,9 +155,7 @@ This is a way for launch the application in **Debug Mode**. By default, **Debug 
 
 During development, it is often a good practice to launch in **Debug Mode**.
 
-||
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/ribbon.png)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/ribbon.png)
 
 --
 
@@ -195,8 +172,6 @@ Since this is a simple **Win32** C++ application,  only the base modules are loa
 
 There are more than these, but I will not list them here, as I will describe a part of their content more in depth in future tutorials.
 
-||
-|:--|
-|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/window.PNG)|
+![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/window.PNG)
 
 This completes this tutorial, as it was meant to only be an introduction to proper use of build features and familiarization of the main panels of VS's user interface.
