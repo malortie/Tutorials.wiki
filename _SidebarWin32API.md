@@ -1,1 +1,1 @@
-[Introduction]()
+[Introduction](https://github.com/malortie/Tutorials/wiki/Win32-API---Introduction)
