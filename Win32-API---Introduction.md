@@ -13,55 +13,114 @@ In this case, readers should refer to external C++ references for memory refresh
 * **Create, build, execute project**
 
 ##Table of content
-1. [A quick look at Visual Studio 2013's user interface]
+1. [A quick look at Visual Studio 2013's user interface]()
 2. [Creating the project]()
 3. [Building the solution]()
 4. [Launching from Visual Studio]()
 
 --
 
-#Quick overview
+#1. A quick look at Visual Studio 2013's user interface
+
+Launch [Visual Studio 2013](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx). You should see the start page empty, as no projects have been created.  
+
+***Note***: If you are logged as a local user/guest or if you do not have a [Microsoft account](http://en.wikipedia.org/wiki/Microsoft_account), you will be prompted to [create one](https://login.live.com/). This step is **optional**.
 
 | _Visual Studio 2013 user interface_ |
 |:--|
 |![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio-introduction-2.png)|
 
 |ID|Name|Details|
-|:--:|:--:|:--|
+|:--:|:--|:--|
 |**_1_** | **Menubar** | This is the most important and fundamental of all projects related creation procedure. Menubar is a navigation utility to be used for interacting with Visual Studio. |
 |**_2_** | **Toolbar** | This control is a set of tools, mostly consisting of shortcuts, instead of using the menu bar. |
-|**_3_** | **Solution exporer** | Readers should refer to this panel for any operation related to workspace or project managment. |
+|**_3_** | **Solution explorer** | Readers should refer to this panel for any operation related to workspace or project managment. |
 |**_4_** | **Text editor** | This is where readers should write code. |
 |**_5_** | **Property window** | Used to display the properties of a particuliar selected item in either solution explorer such as a file or a control in design window. |
 |**_6_** | **Output** | When a project is compiling, this window is mainly used to observe build progression. It is important to keep an eye on this panel while building, as several useful informations such as warning, function deprecation or compile errors will show up in this area. |
 
-#Creating the project
+#2. Creating the project
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio.png)
-
---
-
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/new-project.png)
+To create a project, click on **New Project...**
 
 --
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/new-project-2.png)
+||
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio.png)|
 
 --
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/win32-app-wizard.png)
+You will be asked to select what type of project to create, in this tutorial, we will use by default **Win32 Project**.  
+
+To create a Win32 C++ application, in the window, select to **Visual C++** **→** **Win32** **→** **Win32 Project**
+
+||
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/new-project.png)|
+
 
 --
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/win32-app-wizard-2.png)
+By default, Visual Studio will name your **workspace** the same as your project. As clarity plays an important role in software development, it would be benefical to separate names of both *project* and *workspace*.  
+
+In the **Name** field, rename **Win32Project1** to **introduction**.  
+In the **Solution name** field, rename **Win32Project1** to **win32-tutorials**.
+
+Once the proper changes are done, click **OK** to start up the application wizard.
+
+||
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/new-project-2.png)|
 
 --
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio-introduction.png)
+The **Win32 application wizard** will open to help you configure and setup project settings.  
+
+By default, **Win32 appplication wizard** comes with a template which takes care of creating a [single document interface](http://en.wikipedia.org/wiki/Single_document_interface) application so that it allows for you to begin implenting features instead of spending 10 minutes configuring and setting resources such as [menus](https://msdn.microsoft.com/en-us/library/windows/desktop/ms647553(v=vs.85).aspx), [strings](https://msdn.microsoft.com/en-us/library/windows/desktop/ms647465(v=vs.85).aspx), [dialogs](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644994(v=vs.85).aspx).  
+
+I will not explain or describe too much in depth, as these will be covered later in sections for advanced programming.
+
+For now, simply click **Next**.
+
+|Win32 Application Wizard First page|
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/win32-app-wizard.png)|
 
 --
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio-introduction-2.png)
+On the second page of the **Win32 application wizard**, you will be asked to select a particuliar type of application.
+
+By default, when you choose to create a **Win32 project**, the selected option will be **Win32 Application**. **Addition options** such as **Empty Project**, or **Security Development LifeCycle** can be tweaked. However, for the purpose of this project, we will leave options as they are.
+
+Click on **Finish** to both complete and close project configuration wizard.
+
+
+|Win32 Application Wizard - Second page|
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/win32-app-wizard-2.png)|
+
+--
+
+Once code generation from Win32 template samples is done, your main [IDE](http://en.wikipedia.org/wiki/Integrated_development_environment) view in Visual Studio should look to this.
+
+--
+
+|Main view after code generation|
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/visual-studio-introduction.png)|
+
+-
+
+###If this is not the case
+
+***Pausible causes are listed below:***
+
+* You did not select **Win32 Project**
+* On the second page of **Win32 application wizard**
+  * In *Application type*, **Win32 Application** was not checked
+  * In *Additional options*, you checked **Empty Project**  
+
 
 --
 
@@ -71,19 +130,27 @@ In this case, readers should refer to external C++ references for memory refresh
 
 Proceed to the menu bar and click on **build** → **Build Solution**
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/menu-build.png)
+||
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/menu-build.png)|
 
 --
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-solution.png)
+||
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-solution.png)|
 
 ####Using the solution explorer
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-rmb.png)
+||
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-rmb.png)|
 
 --
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-output.png)
+||
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/build-output.png)|
 
 --
 
@@ -91,8 +158,12 @@ Proceed to the menu bar and click on **build** → **Build Solution**
 
 In the upper left bound of the interface,
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/ribbon.png)
+||
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/ribbon.png)|
 
 --
 
-![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/window.PNG)
+||
+|:-:|
+|![](https://github.com/malortie/Tutorials/blob/master/tutorials/cpp/win32/introduction/images/window.PNG)|
